@@ -135,6 +135,23 @@
         </article>
 
         <article class="item">
+          <p class="item-meta">DCS 340 · Evolutionary Computing · Project III · Fall 2026</p>
+          <h3>Evolving Cross-Country Course Difficulty</h3>
+          <p>
+            Cross-country times aren't directly comparable because every course is different. This project
+            uses a genetic algorithm (Python and DEAP) to learn a difficulty factor for each course in the 2026
+            New England season, using 2,461 TFRRS results from 534 NESCAC, MIT, and WPI runners. The fitness
+            function rewards factors that make each runner's adjusted times as consistent as possible from meet
+            to meet, and Riegel's formula accounts for different race distances. The adjusted times then rank
+            runners on a course-neutral scale, an idea inspired by LACCTiC.
+          </p>
+          <p class="learned"><strong>What I learned:</strong> an evolutionary algorithm is only as trustworthy as the way you check it. This problem has an exact best-fit answer, so I could confirm the GA finds it and see where it struggles, like telling a fast course apart from runners getting fitter over the season.</p>
+          <ul class="links">
+            <li><a href="https://github.com/mhoffman05/xc-course-difficulty-ea" target="_blank" rel="noopener"><span>Project repo and write-up</span><span>View on GitHub →</span></a></li>
+          </ul>
+        </article>
+
+        <article class="item">
           <p class="item-meta">Side project · Fall 2026</p>
           <h3>Tetris Life</h3>
           <p>
