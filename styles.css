@@ -88,6 +88,10 @@ p + p { margin-top: 16px; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 24px; padding-top: 24px; border-top: 1px solid var(--ink); margin-bottom: 28px; }
 .stat-k { display: block; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; }
 .stat-v { display: block; font-size: 38px; font-weight: 700; letter-spacing: -0.01em; }
+.honors { list-style: none; max-width: 780px; margin: 24px 0 28px; }
+.honors li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; padding: 12px 0; border-top: 1px solid var(--mid); }
+.honors li:last-child { border-bottom: 1px solid var(--mid); }
+.honors span { color: var(--muted); font-size: 16px; }
 
 /* Contact */
 .contact { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 40px; font-size: 24px; }
