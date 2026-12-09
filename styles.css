@@ -85,7 +85,7 @@ p + p { margin-top: 16px; }
 .courses th { width: 130px; }
 
 /* Running */
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-top: 24px; border-top: 1px solid var(--ink); margin-bottom: 28px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 24px; padding-top: 24px; border-top: 1px solid var(--ink); margin-bottom: 28px; }
 .stat-k { display: block; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; }
 .stat-v { display: block; font-size: 38px; font-weight: 700; letter-spacing: -0.01em; }
 
